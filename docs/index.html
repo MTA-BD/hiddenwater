@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HiddenWater</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map"></div>
+  <details id="panel" open>
+    <summary>HiddenWater</summary>
+    <form id="search"><input id="place" placeholder="Search a place" aria-label="Search a place"> <button>Go</button></form>
+    <small id="found"></small>
+    <label class="row"><input type="checkbox" id="on" checked> Radar water layer</label>
+    <label>Strength <input type="range" id="opacity" min="0" max="100" value="80"></label>
+    <label>View
+      <select id="view">
+        <option value="latest">Latest water</option>
+        <option value="frequency">How often wet</option>
+        <option value="special">Hidden / check</option>
+      </select>
+    </label>
+    <label>Background
+      <select id="base">
+        <option value="s2">Cloud-free satellite (2016)</option>
+        <option value="daily">Daily satellite (coarse)</option>
+      </select>
+    </label>
+    <div id="colors"></div>
+    <label class="row"><input type="checkbox" id="labels" checked> Date labels</label>
+    <label class="row"><input type="checkbox" id="names" checked> Borders and place names</label>
+    <p id="info">Loading…</p>
+  </details>
+  <script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+earthaccess
+h5py
+numpy
+scipy
+rasterio
+pyproj
+pillow

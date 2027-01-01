@@ -1,0 +1,9 @@
+{
+  "name": "Sundarbans pilot",
+  "bbox": [89.30, 21.85, 89.70, 22.25],
+  "start": "2026-11-01",
+  "end": "2026-12-30",
+  "direction": null,
+  "resolution_m": 30,
+  "max_scenes": 6
+}
